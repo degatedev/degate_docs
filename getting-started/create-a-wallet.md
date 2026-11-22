@@ -12,7 +12,7 @@ Install the iOS or Android app, then choose how you want to add a wallet. Check 
 
 Choose one of the six options on the **Add Wallet** screen:
 
-<img src="../.gitbook/assets/wallet-add-menu.png" alt="Add Wallet screen with Create wallet, Connect hardware wallet, Import wallet, Continue with email, Sync from DeGate Web, and Connect external wallet" width="360">
+<img src="../.gitbook/assets/wallet-add-menu-framed.png" alt="Add Wallet screen with Create wallet, Connect hardware wallet, Import wallet, Continue with email, Sync from DeGate Web, and Connect external wallet" width="360">
 
 * **Create wallet:** generate a new wallet with a 12-word recovery phrase, created locally on your device. Write the phrase down and store it offline. [See how to find and back up your recovery phrase](../security/self-custody-faq.md#what-do-i-need-to-back-up).
 * **Connect hardware wallet:** connect a Bluetooth-capable OneKey or Ledger model. Check the connection screen for supported models and networks. See the FAQ below.
