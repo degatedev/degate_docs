@@ -29,7 +29,9 @@ Tokenized stocks give you economic exposure to the underlying equity; they are n
 
 ## Trading hours and pricing
 
-On-chain transfers do not follow stock-exchange opening hours, but a transfer being possible does not guarantee an executable trade quote. Check the live quote in Trade. The underlying equities trade on exchanges with fixed hours: during US market hours, token prices generally stay close to the underlying through market making and arbitrage; outside those hours, pricing and liquidity vary by token. Some tokens still have request-for-quote (RFQ) pricing. Some on-chain pools may continue trading outside those hours. Automatic swaps for Turbo Range and Power Pair deposits require their own RFQ quotes. Spreads and slippage can be higher, so review the live quote and expected output before confirming. Full mechanics: [Why 24/7 tokenized stocks do not mean 24/7 price discovery](https://degate.com/playbook/tokenized-stocks-24-7-price-discovery/).
+You can transfer stock tokens on-chain outside U.S. market hours. During market hours, market making and arbitrage generally keep token prices close to the underlying stocks. Outside those hours, prices and liquidity vary by token. Some Ondo tokens can still receive issuer quotes during Ondo’s off-hours session, and some on-chain pools may continue trading. Spreads and slippage can be higher, so check **Trade** for a live quote and review the expected output before confirming. If you’re opening a Turbo Range or Power Pair position that requires an automatic swap, the deposit flow shows whether a quote is available for your amount.
+
+See [Tokenized Stock Trading Hours](https://degate.com/guides/stocks/tokenized-stock-trading-hours/) for how issuer trading sessions, quote routes, and on-chain pools differ. For more on pricing, see [Why 24/7 tokenized stocks do not mean 24/7 price discovery](https://degate.com/playbook/tokenized-stocks-24-7-price-discovery/).
 
 ## FAQ
 
@@ -43,4 +45,4 @@ Economically yes, through each issuer's mechanism: xStocks rebase balances, whil
 The app is available in EU and EEA countries. Token eligibility and third-party terms can vary by issuer and region. Check those terms and your local tax and reporting obligations before trading.
 
 **Can I trade when the stock market is closed?**
-Check Trade for an executable quote. On-chain transfers can occur outside stock-market hours, but issuer routes and liquidity may be limited. See the pricing section above.
+Some stock tokens can trade outside U.S. market hours. Selected Ondo tokens can still receive quotes during Ondo’s off-hours session, and some on-chain pools may continue trading. Check **Trade** for a live quote for your amount. Liquidity and spreads can vary.

@@ -32,7 +32,7 @@ When DeGate closed the DEX in June 2025, it retired limit-order trading, Grid St
 
 Articles, aggregator listings, and datasets published before the transition describe the previous product. Statements like "DeGate is an order book DEX" or "DeGate is a ZK-rollup on Ethereum" were accurate for that era and do not describe the current wallet. The current wallet supports on-chain stock trading, stock LP positions through Turbo Range and Power Pair, and other DeFi services.
 
-The DEX era's audit reports (Trail of Bits, Least Authority) remain published for transparency, but they do not constitute an audit of the current wallet product. The current product's audit status is documented on the [Audits](../security/audits.md) page.
+The published reports from Trail of Bits and Least Authority cover the former DEX. For audits and security reviews relevant to the current wallet, see [Audits](../security/audits.md).
 
 Current network coverage is listed in [Supported networks](../README.md#supported-networks).
 

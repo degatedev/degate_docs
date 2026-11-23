@@ -36,7 +36,7 @@ With an exchange account, the exchange holds the assets and your balance is a cl
 
 ## "Non-custodial", "self-custodial", "unhosted": what's the difference?
 
-DeGate is a self-custodial wallet. You may see the other terms in descriptions of wallets, but a label does not explain how a particular wallet stores keys or restores access. Check the recovery requirements for the method you use, as described above.
+All three terms generally describe wallets where you control the keys used to authorize transactions. DeGate is a self-custodial wallet. Key storage and recovery depend on how you set up your wallet. See [What do I need to back up?](#what-do-i-need-to-back-up) for your wallet type.
 
 ## Is self-custody harder to use?
 

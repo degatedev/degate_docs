@@ -5,7 +5,7 @@ Ordinary swaps trade a token against USDC: you pay USDC to buy and receive USDC 
 Two examples:
 
 * **USDC to USDT:** the other token is USDT, a stablecoin, so the fee is 0%.
-* **Selling TSLAx for USDC:** the other token is TSLAx, so the fee is 0.02%. Receiving USDC does not make it a stablecoin swap; the fee follows TSLAx.
+* **Selling TSLAx for USDC:** TSLAx sets the fee tier, so the DeGate platform fee is 0.02%.
 
 There is no subscription fee. Review the platform fee, network cost, and expected output on the confirmation screen before signing.
 
@@ -47,7 +47,7 @@ As of 19 November 2026, automatic swaps within [Power Pair](features/power-pair.
 The stablecoin fee tier includes these fiat-pegged tokens: USDC, USDT, PYUSD, USDS, DAI, USDe, EURC, and many more across supported chains. The app uses the current token classification; review the quoted fee before confirming. Fee tiers can change; the rates here reflect the August 2026 snapshot. If a stablecoin you trade is quoted at 0.02% and you think it belongs in the 0% tier, suggest it through the **Feedback** feature in the DeGate app (or the other channels on [Contact Support](support/contact-support.md)).
 
 **If stablecoin swaps have zero fees, why is USDC to USDT not exactly 1:1?**
-The fee and the exchange rate are two different things. A 0% platform fee means no DeGate swap fee is added; it does not set the rate. USDC and USDT are separate assets with their own market prices, so a swap between them executes at the current market rate on the route, which is typically close to, but not exactly, 1:1. The quote shows the exact amount you will receive before you confirm. Moving USDC between supported chains is a same-asset transfer, described as 1:1 with no DeGate platform fee. Network costs are separate.
+DeGate charges a 0% platform fee on USDC-to-USDT swaps. USDC and USDT are separate tokens with their own market prices, so the exchange rate is usually close to 1:1 and can vary. The quote shows how much USDT you can expect to receive before you confirm. For a transfer of USDC between supported chains, the ratio is 1:1 and the DeGate platform fee is 0%. Network costs are separate.
 
 **What do xStocks and Ondo assets cost to swap?**
 For ordinary swaps, 0.02%, as of August 2026. As of 19 November 2026, automatic swaps in Turbo Range and Power Pair have a 0% DeGate platform swap fee. One boundary note: the tier follows the token classification, not the issuer. Ondo's USDY, a dollar-denominated yield token, sits in the stablecoin tier and swaps at 0%, while ordinary swaps of Ondo's onchain stocks and ETFs have a 0.02% platform fee.

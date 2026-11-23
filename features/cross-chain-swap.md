@@ -21,4 +21,4 @@ Ordinary swaps have a DeGate platform fee of 0% for stablecoins and 0.02% for ot
 No separate bridge step is needed for a supported cross-chain swap. Choose the destination token, then review the quoted route before signing.
 
 **Does DeGate take custody of my funds during the swap?**
-You authorize the transaction from your selected wallet after reviewing the route and quote. Execution uses the protocols shown in the route. Key handling and recovery differ by wallet type; see [Security Overview](../security/security-overview.md) before choosing how to add a wallet.
+DeGate does not hold the private keys to self-custodial wallets. For swaps that use DeGate's solver, the solver briefly holds the funds involved while it executes the route you confirmed. It uses the protocols shown in the route and sends the output to your wallet when the swap completes. See [Security Overview](../security/security-overview.md) for details by wallet type.

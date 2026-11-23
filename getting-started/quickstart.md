@@ -26,7 +26,7 @@ Open **Trade**, choose a supported stock token or another token, and enter the a
 * **Pair one stock token with USDC.** Open [Turbo Range](../features/turbo-range.md) and select a stock/USDC pool. You can deposit the stock token and USDC together or start with USDC alone. If the selected range needs the stock token, the app swaps part of your USDC to prepare the deposit.
 * **Pair two stock tokens.** Open [Power Pair](../features/power-pair.md) from **Home → Power Pair → View More** or **Explore → Native Apps → Power Pair**. Tap **Invest Now**, select two supported Ondo stock tokens, and set a range for their relative price. If the app shows **USDC Only** for your pair and fee tier, select it to fund the position from USDC.
 
-For either product, a deposit that needs an automatic swap requires an RFQ quote before you can submit it. If the app shows “U.S. stock market liquidity is currently unavailable,” try again later. Review the expected deposit amounts and network cost before confirming.
+For either product, a deposit that needs an automatic swap requires a live quote before you can submit it. If the app shows “U.S. stock market liquidity is currently unavailable,” try again later. Review the expected deposit amounts and network cost before confirming.
 
 ## Where to go next
 

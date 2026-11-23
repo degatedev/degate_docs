@@ -10,7 +10,7 @@ Check **Turbo Range in the mobile app** for the current pools, assets, and netwo
 
 Current Ethereum stock pools use [Community V3](https://communityv3.org/), a third-party protocol based on a Uniswap V3 fork. Select a pool and authorize position actions through Turbo Range. The assets you deposit enter Community V3's pool contracts, which govern the position. Community V3 is a separate protocol; its pools are distinct from Uniswap V3 pools.
 
-For an existing position, open **My Positions** and check its network and pool before managing or closing it. Check the pool list for currently available deposits. Wallet-wide network support does not mean an LP pool is available on each network.
+To open a position, check the Turbo Range pool list for pools that accept deposits and the network each one uses. To manage or close an existing position, open **My Positions** and check its pool and network.
 
 ## How you enter a position
 
@@ -18,7 +18,7 @@ For an existing position, open **My Positions** and check its network and pool b
 * **Cross-chain deposits.** For supported routes, fund a position with USDC from another chain. The deposit is routed to the pool's network; check the destination before signing.
 * **No lock-up.** You can close a position at any time; your tokens return to your wallet and earned fees are collected.
 
-An automatic swap requires a request-for-quote (RFQ) price. RFQ availability varies by token. If the required RFQ quote is unavailable, you cannot submit the deposit. If the app shows “U.S. stock market liquidity is currently unavailable,” try again later. When a quote is available, review the expected deposit amounts before confirming.
+An automatic swap needs a live quote for your amount. Quote availability depends on the token, Ondo’s trading session, and the amount you enter. If no quote is available, you can’t submit the deposit yet. If the app shows “U.S. stock market liquidity is currently unavailable,” try again later. When a quote is available, review the expected deposit amounts before confirming.
 
 ## Closing a position
 
