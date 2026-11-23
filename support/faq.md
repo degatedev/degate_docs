@@ -30,19 +30,19 @@ Ordinary swaps have two platform fee tiers, based on the token traded against US
 **How do I fund my wallet?**
 Open **Receive** in the DeGate app, select a supported asset and its network, and copy your address or share its QR code. Send from another wallet or withdraw from an exchange using the same network. See [Quickstart](../getting-started/quickstart.md) for more details.
 
-**Does using DeGate require identity verification?**
-No. DeGate does not require identity verification to create or use a wallet.
+**Does creating a wallet require identity verification?**
+No. DeGate does not require identity verification to create a wallet.
 
 ## Troubleshooting
 
 **My swap is taking longer than expected.**
-Cross-chain swaps typically complete within 30 seconds to 2 minutes; the app shows an estimated completion time before you confirm. Check the status in the **Activity** tab; network congestion can occasionally cause delays. If it fails or remains pending, check its status and transaction record. Before requesting a new quote, confirm the original action has settled and check the balance of the asset you paid with. Send us the transaction hash through Feedback if you need help.
+Cross-chain swaps typically complete within 30 seconds to 2 minutes; the app shows an estimated completion time before you confirm. Check the status in **History**; network congestion can occasionally cause delays. If it fails or remains pending, check its status and transaction record. Before requesting a new quote, confirm the original action has settled and check the balance of the asset you paid with. Send us the transaction hash through Feedback if you need help.
 
-**My hardware wallet transaction failed for lack of gas.**
+**What if my hardware wallet doesn't have enough gas?**
 Check which address needs gas. For a transaction sent from your hardware-wallet address, including a transfer to Action Wallet or a gas top-up, keep the network’s native token at that address. For supported trades and Turbo Range or Power Pair position operations that use Action Wallet, the remaining network fees come from Action Wallet's gas balance. If the app asks you to top up Action Wallet, follow the prompt. See [Fees](../fees.md).
 
-**My balance shows zero after a deposit.**
-Deposits can take a few minutes depending on the blockchain's confirmation time. Pull down to refresh. If the balance is still missing after 10 minutes, check the transaction on a block explorer (Etherscan, Solscan) to confirm it was sent to the correct address on the correct network, then contact support.
+**Why hasn't my deposit appeared yet?**
+Deposits can take a few minutes depending on the blockchain's confirmation time. Pull down to refresh. If the balance is still missing after 10 minutes, check the transaction on a block explorer (Etherscan, Solscan) to confirm it was sent to the correct address on the correct network. Then send the transaction hash through **Feedback** in the app.
 
 ## Trust
 

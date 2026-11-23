@@ -44,4 +44,4 @@ Check every domain, app link, and community channel against [Official Links](../
 * In a dApp, check whether you’re connecting your wallet, signing a message, or approving token spending. Connecting shares your public address. A token approval gives the contract permission to spend the token up to the amount you approve.
 
 **Can DeGate freeze my account?**
-No. DeGate does not hold the private keys to self-custodial wallets. DeGate cannot sign a transfer from your address or freeze the wallet address. Token issuers can restrict certain tokens, and third-party protocols set their own rules for positions. Using DeGate does not remove those restrictions.
+No. DeGate does not hold the private keys to self-custodial wallets. DeGate cannot sign a transfer from your address or freeze the wallet address. Token issuers can restrict certain tokens, and third-party protocols set their own rules for positions.

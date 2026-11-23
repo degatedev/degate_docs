@@ -8,13 +8,13 @@ Key handling and recovery differ by wallet type. A recovery phrase wallet keeps 
 
 ## Can DeGate move, freeze, or seize my funds?
 
-No. DeGate does not hold the private keys to self-custodial wallets. DeGate cannot sign a transfer from your address or freeze the wallet address. This does not make assets unrestricted: token issuers may limit transfers, and third-party pool or vault contracts govern deposited assets. See [Security Overview](security-overview.md).
+No. DeGate does not hold the private keys to self-custodial wallets. DeGate cannot sign a transfer from your address or freeze the wallet address. Token issuers may still set their own transfer rules, and pool or vault contracts govern assets you deposit into them. See [Security Overview](security-overview.md).
 
 ## What do I need to back up?
 
 It depends on how you created the wallet:
 
-* **Mnemonic (recovery phrase) wallet:** Select the wallet itself in the wallet management screen, open **Wallet Details**, and select **Recovery phrase**. If the row shows **Back up now**, follow the prompts. Write down the phrase and store it securely offline. Never store it digitally. Keep a separate backup for each recovery phrase wallet; we cannot replace a lost recovery phrase for you.
+* **Mnemonic (recovery phrase) wallet:** Select the wallet itself in the wallet management screen, open **Wallet Details**, and select **Recovery phrase**. If the row shows **Back up now**, follow the prompts. Write down the phrase and store it securely offline. Never store it digitally. Only you hold this phrase, so keep a separate backup for each recovery phrase wallet.
 * **Email sign-in:** keep access to the linked email address. When you sign in to the DeGate app, enter the six-digit verification code sent to that address. The app asks you to set up a password or biometric unlock on the new device to protect its local data. If you permanently lose access to the linked email, you may be unable to recover the wallet. If you want a wallet you can recover independently of email, choose a recovery phrase wallet or a supported hardware wallet and keep your own backup.
 * **External wallet connected in the app:** back up the external wallet according to its recovery method. On the new device, reconnect the original account through **Connect external wallet** to restore its DeGate-derived addresses and view their balances. These addresses are separate from the external wallet’s own address.
 * **DeGate Web sync:** keep access to the wallet account you used on DeGate Web. Connect it on DeGate Web and sign to generate a QR code. On the new phone, select **Sync from DeGate Web** and scan it within 60 seconds. Keep the code private. [See the web sync steps](../getting-started/create-a-wallet.md#sync-an-existing-degate-web-account).

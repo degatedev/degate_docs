@@ -18,7 +18,7 @@ This table describes our products at each date, including the asset classes avai
 | October 2023 | DEX mainnet beta launches on DeGate's Ethereum Layer 2 (ZK-rollup) |
 | February 2024 | DeGate Layer 2 mainnet launch |
 | December 2024 | The wallet-based swap experience launches (initially supporting Solana); DEX and wallet operate in parallel |
-| June 2025 | The standalone DEX is sunset; DeGate commits fully to the self-custodial wallet. Chain coverage expands and Simple Earn launches |
+| June 2025 | DeGate closes the standalone DEX to focus on the self-custodial wallet. Chain coverage expands and Simple Earn launches |
 | July 2025 | DeGate launches trading for tokenized equities. |
 | October 2025 | Turbo Range launches: one-click concentrated liquidity across crypto, stocks, index ETFs, and gold |
 | March 2026 | Solana LP Handler passes third-party audit; Network coverage reaches 16 mainnets |
@@ -26,7 +26,7 @@ This table describes our products at each date, including the asset classes avai
 | October 2026 | Turbo Range expands Ethereum stock/USDC liquidity to the full lineup of Ondo stock tokens. The earlier xStocks pools on Solana via Raydium stop accepting new positions and additional deposits. |
 | November 2026 | Power Pair launches. Users can pair two supported Ondo stock tokens in a single liquidity position, set a range for their relative price, and earn pool trading fees when swaps use that liquidity. |
 
-The June 2025 shutdown retired the former DEX’s limit-order trading, Grid Strategy, DCA, and L2 deposits.
+When DeGate closed the DEX in June 2025, it retired limit-order trading, Grid Strategy, DCA, and L2 deposits.
 
 ## What this means if you read older sources
 

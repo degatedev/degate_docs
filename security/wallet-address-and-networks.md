@@ -16,7 +16,7 @@ You authorize transactions from the wallet you selected. The key handling and re
 
 ### Hardware wallets
 
-Your private key stays on the hardware device. Connect a Bluetooth-capable OneKey or Ledger model to receive, send, or transfer assets across supported networks. Use [Action Wallet](../security-and-self-custody/action-wallet/README.md) for supported trades and to open and manage [Turbo Range](../features/turbo-range.md) and [Power Pair](../features/power-pair.md) positions. Hardware-wallet accounts in DeGate currently do not support Bitcoin mainnet. Check the app for supported models and networks, and confirm signatures on your device.
+Your private key stays on the hardware device. Connect a Bluetooth-capable OneKey or Ledger model to receive, send, trade, and transfer assets across supported networks. Use [Action Wallet](../security-and-self-custody/action-wallet/README.md) for supported trades and to open and manage [Turbo Range](../features/turbo-range.md) and [Power Pair](../features/power-pair.md) positions. Hardware-wallet accounts in DeGate currently do not support Bitcoin mainnet. Check the app for supported models and networks, and confirm signatures on your device.
 
 Your hardware-wallet address pays gas in the native token of the network for each transaction it sends. This includes transfers to Action Wallet and any gas top-up transactions. For supported trades and Turbo Range or Power Pair position operations that use Action Wallet, Action Wallet covers the remaining network fees from its own gas balance. If that balance runs low, top it up from your hardware wallet. Review the estimated network fees before signing. See [Fees](../fees.md) for details.
 
