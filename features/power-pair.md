@@ -6,7 +6,9 @@ Stock pools in [Turbo Range](turbo-range.md) pair a stock token with USDC. Power
 
 ## Where it runs
 
-Power Pair uses pools of Ondo stock tokens on Ethereum that run on the third-party Community V3 protocol. The assets you deposit enter Community V3’s pool contracts, which govern the position. Check the selected pair’s network before investing.
+Power Pair uses Ethereum pools that pair two Ondo stock tokens. The pools run on [Community V3](https://communityv3.org/), a third-party protocol based on a fork of Uniswap V3. You authorize the deposit in DeGate, and your tokens enter the Community V3 pool contracts. You can view and manage the position in **My Positions**. Check the selected pair’s network before investing.
+
+See [what SlowMist found in its review of the specified Community V3 contracts](turbo-range.md#where-it-runs).
 
 ## Open a position
 

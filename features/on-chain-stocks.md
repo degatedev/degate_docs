@@ -25,7 +25,7 @@ xStocks are tokenized equities backed 1:1 by the underlying stock through the Ba
 
 ## What tokenized stocks are, and are not
 
-Tokenized stocks give you economic exposure to the underlying equity; they are not shares held in a securities account in your name, and they do not confer shareholder voting rights. The precise legal form depends on the issuer (a Backed tracker certificate and an Ondo issuer claim are different instruments), so before trading, read the issuer's own terms. For a plain-language comparison of issuance models, see [What is the tokenized stock in your wallet?](https://degate.com/playbook/tokenized-stock-issuance-models/) in the DeGate reference library.
+Tokenized stocks give you economic exposure to the underlying equity. Holding the tokens does not give you shareholder voting rights in the underlying company. In its [Broadridge announcement](https://ondo.finance/blog/ondo-partners-with-broadridge-for-tokenized-stocks-voting-capabilities), Ondo said holders will be able to express voting preferences through Broadridge to the issuer of the Ondo stock tokens, which holds the underlying shares. Check Ondo’s updates for launch status and which tokens are covered. The legal form and holder rights depend on the issuer, so read the issuer’s terms before trading. For a plain-language comparison of issuance models, see [What is the tokenized stock in your wallet?](https://degate.com/playbook/tokenized-stock-issuance-models/) in the DeGate reference library.
 
 ## Trading hours and pricing
 
@@ -39,7 +39,7 @@ See [Tokenized Stock Trading Hours](https://degate.com/guides/stocks/tokenized-s
 Ordinary swaps of Ondo stock tokens and xStocks have a 0.02% DeGate platform fee, as of August 2026. As of 19 November 2026, automatic swaps in Turbo Range and Power Pair have a 0% DeGate platform swap fee. Network costs and pool trading fees may still apply. See [Fees](../fees.md).
 
 **Do I receive dividends?**
-Economically yes, through each issuer's mechanism: xStocks rebase balances, while Ondo reflects dividends in the token price. Neither pays cash to your wallet. Details: [How tokenized stock dividends work](https://degate.com/playbook/tokenized-stock-dividends-mechanisms/).
+You generally receive the economic effect of dividends through the token. xStocks adjust token balances through rebasing, and Ondo reflects dividends in the token price. You usually won’t receive a separate cash dividend in your wallet. Details: [How tokenized stock dividends work](https://degate.com/playbook/tokenized-stock-dividends-mechanisms/).
 
 **Can I buy tokenized stocks from the EU?**
 The app is available in EU and EEA countries. Token eligibility and third-party terms can vary by issuer and region. Check those terms and your local tax and reporting obligations before trading.
