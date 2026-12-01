@@ -1,6 +1,6 @@
 # Stock Token Quotes
 
-In **Trade**, DeGate requests quotes from providers available for your token, network, and order size. These can include CoW Protocol (via CoW Swap), LI.FI, OKX DEX, 1inch, and Jupiter. DeGate compares the amounts you would receive after provider and DeGate fees, then shows the selected quote and its fees before you confirm.
+In **Trade**, DeGate requests quotes from providers available for your token, network, and order size. These can include CoW Swap, LI.FI, OKX DEX, 1inch, and Jupiter. DeGate compares the amounts you would receive after provider and DeGate fees, then shows the selected quote and its fees before you confirm.
 
 ## Where Ondo stock-token quotes come from
 
