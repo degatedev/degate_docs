@@ -31,6 +31,6 @@ For either product, a deposit that needs an automatic swap requires a live quote
 ## Where to go next
 
 * Trade supported stock tokens: [On-Chain Stocks](../features/on-chain-stocks.md)
-* Explore other earning products: [Simple Earn](../features/simple-earn.md)
+* Explore third-party DeFi apps in the [in-app browser](../features/integrations.md#web3-browser).
 * Understand what you pay: [Fees](../fees.md)
 * Choose a wallet and backup method: [Security Overview](../security/security-overview.md)

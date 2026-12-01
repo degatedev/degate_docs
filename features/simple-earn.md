@@ -1,25 +1,14 @@
 # Simple Earn
 
-Use Simple Earn to deposit USDC into available DeFi vaults. There is no DeGate deposit, withdrawal, or performance fee. The vault protocol determines how deposits are used and how returns are generated.
+Open the balances screen in the DeGate app and tap **Earn** to access Simple Earn. If you already have a position, you can view it and withdraw from there.
 
-* **Established underlying protocols.** Vaults connect to Morpho (on Ethereum) and Kamino (on Solana), both established, audited DeFi lending and yield protocols. The live vault list is in the app.
-* **Cross-chain deposits.** On supported routes, your USDC is sent to the selected vault's network. Check the destination and quote before depositing.
-* **Position management.** View deposits and available actions in the app. Review the current value, estimated yield, and withdrawal conditions for the vault you select.
+## Withdraw from an existing position
 
-## What returns to expect
+1. Open **Earn** from the balances screen and select your position.
+2. Review the withdrawal details shown in the app, then follow the prompts to confirm.
 
-Check the selected vault for its current estimated APY. The estimate can change with lending demand, liquidity, and the underlying strategy; it does not guarantee future returns. Review the protocol, deposit asset, withdrawal conditions, and risks before signing.
+Withdrawal availability depends on the vault's terms and available liquidity. Check the details for your position in the app.
 
-## FAQ
+## Where your assets are held
 
-**Where does the yield come from?**
-The selected Morpho or Kamino vault strategy generates yield through the underlying protocol's lending markets. Use Simple Earn to deposit and manage the position.
-
-**What does Simple Earn cost?**
-There is no DeGate deposit, withdrawal, or performance fee. Network costs and the underlying protocol's terms still apply.
-
-**Can I withdraw at any time?**
-There is no additional DeGate lock-up period. Check the selected vault's withdrawal conditions and available liquidity before depositing.
-
-**Do I give up custody when I deposit?**
-Deposits go into the selected vault's smart contracts, authorized by your key. The vault contracts govern your deposit and its risks; Simple Earn provides the interface for managing it.
+Assets deposited through Simple Earn are held in the selected third-party vault's smart contracts. The vault's strategy determines how it generates yield, and its contracts govern deposits and withdrawals. See [Fees](../fees.md) for DeGate's fee policy.

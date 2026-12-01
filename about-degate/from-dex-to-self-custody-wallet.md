@@ -42,7 +42,7 @@ Current network coverage is listed in [Supported networks](../README.md#supporte
 No. We closed the L2 order book DEX in June 2025. Our current product is the self-custodial multichain crypto wallet we launched in 2024.
 
 **What happened to the old DEX’s trading features?**
-The former DEX’s order book, limit-order trading, Grid Strategy, and DCA were retired when the DEX closed in June 2025. In our current wallet, you can use cross-chain swaps, on-chain stock trading, Turbo Range, Power Pair, and Simple Earn.
+The former DEX’s order book, limit-order trading, Grid Strategy, and DCA were retired when the DEX closed in June 2025. In our current wallet, you can trade on-chain stocks, swap across chains, and manage stock liquidity positions through Turbo Range and Power Pair.
 
 **Are the DEX and the wallet run by the same team?**
 Yes. We developed the wallet as the next product from the same project.

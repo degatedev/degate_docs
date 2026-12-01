@@ -19,7 +19,7 @@ Hardware-wallet users use [Action Wallet](security-and-self-custody/action-walle
 * **Pair two on-chain stocks.** In [Power Pair](features/power-pair.md), choose two supported Ondo stock tokens for one liquidity position. Set a range for their relative price and earn a share of pool trading fees when swaps use your liquidity.
 * **Swap and move assets across chains.** Use [Cross-chain Swap](features/cross-chain-swap.md) to trade through available routes, or [Built-in USDC](features/built-in-usdc.md) to transfer USDC between supported networks.
 * **Manage wallets and assets.** Create or import a recovery phrase wallet, connect a supported hardware or external wallet, or continue with email. View balances, send and receive assets, and check transaction records.
-* **Use other DeFi services.** Deposit into available vaults through [Simple Earn](features/simple-earn.md), or access applications such as Hyperliquid and Polymarket through [Integrations](features/integrations.md) and the in-app browser.
+* **Explore third-party DeFi apps.** Use the [in-app browser](features/integrations.md#web3-browser) to access apps such as Hyperliquid and Polymarket from your wallet.
 
 ## How DeGate works
 

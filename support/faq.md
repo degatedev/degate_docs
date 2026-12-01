@@ -30,6 +30,9 @@ Ordinary swaps have two platform fee tiers, based on the token traded against US
 **How do I fund my wallet?**
 Open **Receive** in the DeGate app, select a supported asset and its network, and copy your address or share its QR code. Send from another wallet or withdraw from an exchange using the same network. See [Quickstart](../getting-started/quickstart.md) for more details.
 
+**Where can I find or withdraw my Simple Earn position?**
+Open the balances screen in the DeGate app and tap **Earn** to access Simple Earn. Select your position to view it or withdraw, subject to the vault's withdrawal terms. See [Simple Earn](../features/simple-earn.md) for details.
+
 **Does creating a wallet require identity verification?**
 No. DeGate does not require identity verification to create a wallet.
 
