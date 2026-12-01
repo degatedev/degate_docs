@@ -1,4 +1,4 @@
-# How DeGate Quotes Stock Token Trades
+# Stock Token Quotes
 
 In **Trade**, select the stock token and network, then enter the amount you want to buy or sell. The app shows the live quote, expected output, and fees before you confirm. Request a quote for the amount you actually plan to trade.
 

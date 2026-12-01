@@ -15,7 +15,7 @@
 ## Features
 
 * [On-Chain Stocks](features/on-chain-stocks.md)
-* [How DeGate Quotes Stock Token Trades](features/stock-token-trade-quotes.md)
+* [Stock Token Quotes](features/stock-token-trade-quotes.md)
 * [Turbo Range](features/turbo-range.md)
 * [Power Pair](features/power-pair.md)
 * [Cross-chain Swap](features/cross-chain-swap.md)

@@ -20,7 +20,7 @@ To open a position, check the Turbo Range pool list for pools that accept deposi
 * **Cross-chain deposits.** For supported routes, fund a position with USDC from another chain. The deposit is routed to the pool's network; check the destination before signing.
 * **No lock-up.** You can close a position at any time; your tokens return to your wallet and earned fees are collected.
 
-The app requests a live quote for the amount it needs to swap. If you buy the stock token separately in **Trade**, the quote there is based on the amount you enter. Quote availability depends on the token, Ondo’s trading session, and the amount you enter. If no quote is available, you can’t submit the deposit yet. If the app shows “U.S. stock market liquidity is currently unavailable,” try again later. When a quote is available, review the expected deposit amounts before confirming. See [How DeGate Quotes Stock Token Trades](stock-token-trade-quotes.md#automatic-swaps-when-funding-a-stock-lp) for how the app checks the quote for your deposit.
+The app requests a live quote for the amount it needs to swap. If you buy the stock token separately in **Trade**, the quote there is based on the amount you enter. Quote availability depends on the token, Ondo’s trading session, and the amount you enter. If no quote is available, you can’t submit the deposit yet. If the app shows “U.S. stock market liquidity is currently unavailable,” try again later. When a quote is available, review the expected deposit amounts before confirming. See [Stock Token Quotes](stock-token-trade-quotes.md#automatic-swaps-when-funding-a-stock-lp) for how the app checks the quote for your deposit.
 
 ## Closing a position
 
