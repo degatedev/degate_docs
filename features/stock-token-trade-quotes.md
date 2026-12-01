@@ -16,6 +16,6 @@ Some Ondo stock tokens can still receive quotes during Ondo's off-hours session.
 
 ## Automatic swaps when funding a stock LP
 
-[Turbo Range](turbo-range.md) and [Power Pair](power-pair.md) may swap part of your deposit to prepare the two assets needed for your position. The deposit flow checks for a live quote for the amount it needs to swap. If a quote is available, review the expected amounts of both assets before confirming.
+[Turbo Range](turbo-range.md) and [Power Pair](power-pair.md) may swap part of your deposit to prepare the two assets needed for your position. The deposit flow checks for a live quote for the amount it needs to swap. When the automatic swap receives an Ondo quote, it can draw on the liquidity of the underlying U.S. stock market. This can reduce the price impact of larger swaps when on-chain pools are shallow. If a quote is available, review the expected amounts of both assets before confirming.
 
 If the app shows “U.S. stock market liquidity is currently unavailable,” the required swap cannot be quoted at that time. You can try again later.
