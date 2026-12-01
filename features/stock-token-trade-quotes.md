@@ -1,10 +1,10 @@
 # Stock Token Quotes
 
-In **Trade**, select the stock token and network, then enter the amount you want to buy or sell. The app shows the live quote, expected output, and fees before you confirm. Request a quote for the amount you actually plan to trade.
+In **Trade**, DeGate requests quotes from providers available for your token, network, and order size. These can include CoW Protocol (via CoW Swap), LI.FI, OKX DEX, 1inch, and Jupiter. DeGate compares the amounts you would receive after provider and DeGate fees, then shows the selected quote and its fees before you confirm.
 
 ## Where Ondo stock-token quotes come from
 
-For eligible Ondo stock-token orders, a solver partner integrated with DeGate can request a quote through Ondo's official API. The quote draws on the price and available liquidity of the underlying U.S. stock. This can reduce the price impact of larger orders when on-chain pools are shallow. Availability and executable amounts depend on the token, trading session, and order size.
+For eligible Ondo stock-token orders, DeGate considers the issuer route among its preferred options when it is available. A solver partner integrated with DeGate requests the quote through Ondo's official API, drawing on the price and available liquidity of the underlying U.S. stock. This can reduce the price impact of larger orders when on-chain pools are shallow. Availability and executable amounts depend on the token, trading session, and order size.
 
 Some Ondo stock tokens can still receive quotes during Ondo's off-hours session. The live quote in **Trade** shows what is available for your amount. See [Tokenized Stock Trading Hours](https://degate.com/guides/stocks/tokenized-stock-trading-hours/) for how issuer quotes and on-chain pools operate across trading sessions.
 
