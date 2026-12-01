@@ -10,7 +10,7 @@ Check **Turbo Range in the mobile app** for the current pools, assets, and netwo
 
 Current Ethereum stock pools use [Community V3](https://communityv3.org/), a third-party protocol based on a Uniswap V3 fork. Select a pool and authorize position actions through Turbo Range. The assets you deposit enter Community V3's pool contracts, which govern the position. Community V3 is a separate protocol; its pools are distinct from Uniswap V3 pools.
 
-In its [20 September 2026 statement](https://github.com/slowmist/Knowledge-Base/blob/master/open-report-V2/statement/STATEMENT.pdf), SlowMist reported that, at Ethereum mainnet block 26,016,048, the deployed bytecode of the seven Community V3 contracts it examined matched the executable logic of the corresponding Uniswap V3 deployments. The differences were limited to deployment-specific address constants. The statement documents a technical comparison and a limited configuration review. It is not a smart contract audit report.
+In its [20 September 2026 statement](https://github.com/slowmist/Knowledge-Base/blob/master/open-report-V2/statement/STATEMENT.pdf), SlowMist reported that, at Ethereum mainnet block 26,016,048, the deployed bytecode of the seven Community V3 contracts it examined matched the executable logic of the corresponding Uniswap V3 deployments. The differences were limited to deployment-specific address constants. The statement lists the contract addresses and records the factory’s fee tiers and ownership at that block.
 
 To open a position, check the Turbo Range pool list for pools that accept deposits and the network each one uses. To manage or close an existing position, open **My Positions** and check its pool and network.
 
