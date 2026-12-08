@@ -36,7 +36,7 @@ If you used DeGate Web, connect the original wallet account on DeGate Web, then 
 
 ## Supported networks
 
-The current list of supported networks appears in [What is DeGate](../README.md#supported-networks), with per-network fee tiers on the [Fees](../fees.md) page. An address for a newly supported chain is generated when you first enable it. Hardware-wallet accounts cover a subset of networks; check the app for current coverage.
+See [What is DeGate](../README.md#supported-networks) for the current list of supported networks. An address for a newly supported chain is generated when you first enable it. Hardware-wallet accounts cover a subset of networks; check the app for current coverage.
 
 ## What this means for recovery
 

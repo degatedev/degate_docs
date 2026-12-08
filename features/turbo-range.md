@@ -1,6 +1,6 @@
 # Turbo Range
 
-Use Turbo Range to open and manage stock liquidity provision (LP) positions. Select a pool, fee tier, price range, and deposit amount, then review the assets and network cost before signing. Your position can earn a share of pool trading fees when trades use its liquidity within that range.
+Use Turbo Range to open and manage stock liquidity provision (LP) positions. Select a pool, an **Earn rate**, a price range, and a deposit amount, then review the assets and network cost before signing. Each pool has a fixed trading fee rate, shown in the app as **Earn rate**. Your position can earn a share of those trading fees when swaps use its liquidity within your selected range.
 
 ## What you can provide liquidity for
 
