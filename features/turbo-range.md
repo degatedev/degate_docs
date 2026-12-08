@@ -36,7 +36,7 @@ Buying tokens separately in Trade before opening, or selling returned tokens in 
 
 ## Earnings and risks
 
-The app calculates **Estimated APR** from price volatility over the past 7 days and your selected price range. At **100% in range**, the estimate assumes that the price stays within your range the whole time and that future volatility matches the past 7 days. Lowering the assumed time in range reduces the estimate proportionally. At 50%, it shows half the 100% value. The dashed line on the chart shows a simulated price path.
+The app calculates **Estimated APR** from price volatility over the past 7 days and your selected price range. At **100% in range**, the estimate assumes that the price stays within your range the whole time and that future volatility matches the past 7 days. Lowering the assumed time in range reduces the estimate proportionally. At 50%, it shows half the 100% value. The dashed line on the chart shows a price path simulated under this in-range assumption, not a forecast. Estimated APR does not guarantee future returns.
 
 **Best APR** marks the earn rate with the highest yield in a 7-day backtest that uses the lowest and highest prices from those 7 days as the range.
 
