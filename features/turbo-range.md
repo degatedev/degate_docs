@@ -36,7 +36,11 @@ Buying tokens separately in Trade before opening, or selling returned tokens in 
 
 ## Earnings and risks
 
-The displayed APR is an annualized estimate based on historical pool activity. It does not guarantee future returns. Fees actually earned depend on trading volume, how trades use your liquidity, other liquidity in the pool, and whether the price remains within your range. Evaluate fees received together with the current value of both position assets.
+The app calculates **Estimated APR** from price volatility over the past 7 days and your selected price range. At **100% in range**, the estimate assumes that the price stays within your range the whole time and that future volatility matches the past 7 days. Lowering the assumed time in range reduces the estimate proportionally. At 50%, it shows half the 100% value. The dashed line on the chart shows a simulated price path.
+
+**Best APR** marks the earn rate with the highest yield in a 7-day backtest that uses the lowest and highest prices from those 7 days as the range.
+
+Fees actually earned depend on trading volume, how trades use your liquidity, other liquidity in the pool, and whether the price remains within your range. Evaluate fees received together with the current value of both position assets.
 
 Concentrated-liquidity positions are subject to impermanent loss and smart-contract risk. Pool activity and price movement change the amounts of both tokens in your position. If the price moves outside the selected range, the position generally holds one side of the pair and stops earning new trading fees at the current price. See the FAQ below before changing your strategy or closing.
 
