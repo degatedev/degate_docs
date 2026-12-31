@@ -22,9 +22,25 @@ To open a position, check the Turbo Range pool list for pools that accept deposi
 
 The app requests a live quote for the amount it needs to swap. If you buy the stock token separately in **Trade**, the quote there is based on the amount you enter. Quote availability depends on the token, Ondo’s trading session, and the amount you enter. If no quote is available, you can’t submit the deposit yet. If the app shows “U.S. stock market liquidity is currently unavailable,” try again later. When a quote is available, review the expected deposit amounts before confirming. See [Stock Token Quotes](stock-token-trade-quotes.md#automatic-swaps-when-funding-a-stock-lp) for how the app checks the quote for your deposit.
 
+## Open a position
+
+1. Select a stock pool. Choose an **Earn rate** and open **Set Price Range** to set the lower and upper prices.
+2. Under **Your investment**, choose a deposit mode and enter the amount. If an automatic swap is needed, check the quoted amounts.
+3. Tap **Create Position**. In **Review Investment**, check the proposed deposit, the assets under **After auto-swap** if shown, the price range, and **Max network fee**.
+4. Submit the investment. If you’re using a hardware wallet, follow the [Action Wallet signing steps](../security-and-self-custody/action-wallet/how-it-works.md#actionwallet-gitbook-openaturborangeposition).
+5. When you see **Creation Successful**, check **Invested** and **Returned** for the final amounts. Tap **View Position** to open the position details.
+
+## View positions and earnings
+
+Open a position in **My Positions** to see its current price, range, active capital, yield, and APR. The details also show the pool, network, and initial entry price.
+
+In **History**, use **Activity** to see entries for creating, increasing, and closing positions. Open **Earnings** to see **Total PnL**, **Yield**, and **Principal PnL**. Use the filter to switch between **All positions**, **Active positions**, and **Closed positions**.
+
+**Principal PnL** shows how much you’ve gained or lost on the assets you invested, measured in USD. Trading fees earned by the position appear under **Yield**. Principal PnL excludes gas costs.
+
 ## Closing a position
 
-Before closing, review the assets and any unclaimed fees you will receive. Closing returns the assets the position holds at that time, which may include both the stock token and USDC.
+Open the position and tap **Withdraw & Close**. Review the assets and any unclaimed fees before confirming. **Closing Position** shows the estimated amounts under **Est. receive**. When **Position Closed** appears, check the final amounts under **Received**. Tap **View Position** to see the closed position, including **Total principal** and **Total withdrawal & claim**. Closing returns the assets the position holds at that time, which may include both the stock token and USDC.
 
 To end up with only USDC, request a separate quote in **Trade** after closing to sell any stock tokens you receive. That sale requires an executable quote and follows the ordinary swap fees and network costs. You can also keep the returned tokens in your wallet.
 
@@ -38,7 +54,9 @@ Buying tokens separately in Trade before opening, or selling returned tokens in 
 
 The app calculates **Estimated APR** from price volatility over the past 7 days and your selected price range. At **100% in range**, the estimate assumes that the price stays within your range the whole time and that future volatility matches the past 7 days. Lowering the assumed time in range reduces the estimate proportionally. At 50%, it shows half the 100% value. The dashed line on the chart shows a price path simulated under this in-range assumption, not a forecast. Estimated APR does not guarantee future returns.
 
-**Best APR** marks the earn rate with the highest yield in a 7-day backtest that uses the lowest and highest prices from those 7 days as the range.
+**Best APR** marks the earn rate with the highest yield in a 7-day backtest that uses the lowest and highest prices from those 7 days as the range. In **Select Earn Rate**, tap **View Backtest** to compare **7D APR** and **Hours with fees** by earn rate. Scroll down to see hourly fees per $100,000 in the backtest.
+
+In **Set Price Range**, the lower and upper prices snap to the nearest tick for the selected pool. A tick is a step in the pool's price grid. Tap **View more** below the asset split to open **Assets per Tick** and see which assets the example allocates to each price interval.
 
 Fees actually earned depend on trading volume, how trades use your liquidity, other liquidity in the pool, and whether the price remains within your range. Evaluate fees received together with the current value of both position assets.
 

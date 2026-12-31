@@ -28,6 +28,8 @@ Open **Trade**, choose a supported stock token or another token, and enter the a
 
 For either product, a deposit that needs an automatic swap requires a live quote before you can submit it. If the app shows “U.S. stock market liquidity is currently unavailable,” try again later. Review the expected deposit amounts and network cost before confirming.
 
+If you’re using a hardware wallet, follow the [Action Wallet signing steps](../security-and-self-custody/action-wallet/how-it-works.md#actionwallet-gitbook-openaturborangeposition) to open either position.
+
 ## Where to go next
 
 * Trade supported stock tokens: [On-Chain Stocks](../features/on-chain-stocks.md)

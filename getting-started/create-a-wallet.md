@@ -33,7 +33,7 @@ If you permanently lose access to the email address linked to your wallet, you m
 
 Generate and scan the code in private. Stop any screen sharing, recording, or livestream before generating it. Do not share the QR code.
 
-Use the iOS or Android app for swaps, transfers, and Turbo Range position actions.
+Use the iOS or Android app for swaps, transfers, and Turbo Range or Power Pair position actions.
 
 ## FAQ
 

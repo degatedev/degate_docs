@@ -14,9 +14,9 @@ All accounts on the same hardware wallet share one Action Wallet. To see its add
 _Only sign the Action Wallet setup message inside the official DeGate app. Never sign it on any other website or app._
 {% endhint %}
 
-## Open a Turbo Range position <a href="#actionwallet-gitbook-openaturborangeposition" id="actionwallet-gitbook-openaturborangeposition"></a>
+## Open a Turbo Range or Power Pair position <a href="#actionwallet-gitbook-openaturborangeposition" id="actionwallet-gitbook-openaturborangeposition"></a>
 
-Here’s what happens when you open a Turbo Range position:
+Turbo Range and Power Pair use the same Action Wallet steps:
 
 1. **Review the position in the DeGate app**\
    On your hardware wallet, check the amount and the destination (your Action Wallet), then confirm the transfer.
